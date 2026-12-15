@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-sc
+
+<title>Meu Rastreador</title>
+
+</head>
+
+<body>
+
+<h1>Meu Rastreador de Testes</h1>
+
+<p>Projeto educativo de rastreamento.</p>
+
+<button onclick="contar()">Registrar clique</button>
+
+<p id="total">Cliques: 0</p>
+
+<script>
+
+let cliques = 0;
+
+function contar() {
+
+cliques++;
+
+document.getElementById("total").textContent =
+
+"Cliques: " + cliques;
+
+}
+
+</script>
+
+</body>
+
+</html>
