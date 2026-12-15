@@ -1,43 +1,29 @@
 <!DOCTYPE html>
-
 <html lang="pt-BR">
-
 <head>
-
 <meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-sc
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meu Rastreador</title>
-
 </head>
-
 <body>
 
 <h1>Meu Rastreador de Testes</h1>
 
-<p>Projeto educativo de rastreamento.</p>
+<p>Teste do contador de cliques.</p>
 
-<button onclick="contar()">Registrar clique</button>
+<button id="botao">Registrar clique</button>
 
-<p id="total">Cliques: 0</p>
+<h2 id="total">Cliques: 0</h2>
 
 <script>
-
 let cliques = 0;
 
-function contar() {
-
-cliques++;
-
-document.getElementById("total").textContent =
-
-"Cliques: " + cliques;
-
-}
-
+document.getElementById("botao").addEventListener("click", function() {
+  cliques++;
+  document.getElementById("total").textContent =
+    "Cliques: " + cliques;
+});
 </script>
 
 </body>
-
 </html>
